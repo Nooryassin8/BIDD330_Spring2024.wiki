@@ -1,3 +1,7 @@
+
+<img width="602" alt="Screenshot 2024-04-23 231416" src="https://github.com/Nooryassin8/BIDD330_Spring2024/assets/132314070/d193ad50-d84f-4a0e-b3eb-54a269fe5d4b">
+<img width="489" alt="Screenshot 2024-04-23 232031" src="https://github.com/Nooryassin8/BIDD330_Spring2024/assets/132314070/baf8a7fe-347f-4ae4-90dd-c6f436a36eff">
+
 Summary of lessons learned
 
 1-	I learned how to import a CSV file into local SQL server and then to Azure server
