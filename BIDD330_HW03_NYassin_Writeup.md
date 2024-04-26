@@ -10,6 +10,8 @@ Summary of lessons learned
 
 
 
+
+
 •    What did you learn about python & Jupyter Notebook?
 
 Python:
