@@ -28,8 +28,9 @@ First thing, I connected to the data source from black_unemployment database in 
                                                                   Drill Through Page in PowerBi
 
 
-                                                                                 Summary
-
+     
+                                                                           
+Summary
 Mastering advanced Power BI techniques empowers users to harness the full potential of their data, driving more insightful analysis and strategic decision-making. By deepening knowledge       skills in these areas, we can create more effective and impactful data solutions.
   
 <img width="654" alt="Screenshot 2024-05-28 121421" src="https://github.com/Nooryassin8/BIDD330_Spring2024/assets/132314070/cd663722-0559-4fbe-a47d-a261843a7d35">
